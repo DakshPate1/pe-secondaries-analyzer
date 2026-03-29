@@ -1,0 +1,13 @@
+fund,strategy,vintage,fund_age,nav,discount,purchase_price,n_distribution_years,projected_total_distributions,forward_irr,forward_irr_pct,hurdle_rate,decision
+PG_INFRA_2015_III,Infrastructure,2015,9,0.62,0.15,0.527,3,0.713,0.193,19.3,0.12,invest
+PG_INFRA_2018_IV,Infrastructure,2018,6,2.98,0.15,2.533,5,3.427,0.1465,14.65,0.12,invest
+PG_INFRA_2020_V,Infrastructure,2020,4,4.28,0.15,3.638,8,4.922,0.1207,12.07,0.12,invest
+PG_DEBT_2016_III,Private Debt,2016,8,0.68,0.15,0.578,3,0.782,0.193,19.3,0.12,invest
+PG_DEBT_2018_IV,Private Debt,2018,6,1.68,0.15,1.428,5,1.932,0.1465,14.65,0.12,invest
+PG_DEBT_2020_V,Private Debt,2020,4,2.62,0.15,2.227,8,3.013,0.1207,12.07,0.12,invest
+PG_PE_2016_IV,Private Equity,2016,8,1.12,0.15,0.952,3,1.288,0.193,19.3,0.12,invest
+PG_PE_2018_V,Private Equity,2018,6,2.95,0.15,2.5075,5,3.3925,0.1465,14.65,0.12,invest
+PG_PE_2020_VI,Private Equity,2020,4,4.58,0.15,3.893,8,5.267,0.1207,12.07,0.12,invest
+PG_RE_2016_III,Real Estate,2016,8,0.72,0.15,0.612,3,0.828,0.193,19.3,0.12,invest
+PG_RE_2018_IV,Real Estate,2018,6,1.72,0.15,1.462,5,1.978,0.1465,14.65,0.12,invest
+PG_RE_2020_V,Real Estate,2020,4,2.85,0.15,2.4225,8,3.2775,0.1207,12.07,0.12,invest
